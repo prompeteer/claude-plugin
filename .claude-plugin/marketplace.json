@@ -1,0 +1,31 @@
+{
+  "name": "prompeteer-marketplace",
+  "owner": {
+    "name": "Prompeteer.ai",
+    "url": "https://prompeteer.ai"
+  },
+  "metadata": {
+    "description": "Official Prompeteer.ai plugin marketplace - contextual AI prompt engineering",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "prompeteer",
+      "source": "./",
+      "description": "Contextual AI prompt engineering for all top platforms, apps and models with PromptIQ scoring and PromptDrive vault integration",
+      "author": {
+        "name": "Prompeteer.ai",
+        "url": "https://prompeteer.ai"
+      },
+      "license": "MIT",
+      "homepage": "https://prompeteer.ai",
+      "keywords": [
+        "prompt-engineering",
+        "ai",
+        "llm",
+        "prompt-optimization"
+      ],
+      "category": "productivity"
+    }
+  ]
+}

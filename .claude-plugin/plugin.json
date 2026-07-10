@@ -1,0 +1,27 @@
+{
+  "name": "prompeteer",
+  "version": "1.1.0",
+  "description": "Contextual AI prompt engineering for all top platforms, apps and models with PromptIQ scoring and PromptDrive vault integration",
+  "author": {
+    "name": "Prompeteer.ai",
+    "url": "https://prompeteer.ai"
+  },
+  "homepage": "https://prompeteer.ai",
+  "repository": "https://github.com/prompeteer/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "prompt-engineering",
+    "ai",
+    "llm",
+    "contextual-ai",
+    "prompt-optimization",
+    "multi-platform",
+    "prompt-scoring"
+  ],
+  "mcpServers": {
+    "prompeteer": {
+      "type": "http",
+      "url": "https://prompeteer.ai/mcp"
+    }
+  }
+}
